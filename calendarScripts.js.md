@@ -1,0 +1,7 @@
+<h2>calendarScripts.js</h2>
+
+<h3>Summary:</h3>
+<p> We are using a third party Jquery library, the dependencies will be listed below to make this library run. In essence, this library generates a 
+calendar. Our code then fills(color based) the date that has data. The code calls our API getQueryData and our internal functions change the date to the Jquery datepicker format, ie from 2001-02-03 to 02-03-2001. 
+
+<h3>Future Updates:</h3> 
