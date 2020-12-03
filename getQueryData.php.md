@@ -30,3 +30,12 @@ MySQL call: "SELECT DISTINCT DATE(scan_date) as date, DATEDIFF(alert_process_dat
 
 <li>testingtimes.js function: getTimesArray(date) MySQL call: 'select scan_date from cs_audit.v_alert_log where DATE(scan_date)=" '+ date + '";'</li>
 </ul>
+
+<h3>Edge Cases</h3>
+<p>The date format must be 'MM-DD-YYYY' otherwise this will be an edge case, also worth mentioning that it must be in string format.
+Because it also uses or API getQueryData, then the call or query must be valid as well. </p>
+
+<h3>Function Calls/Dependencies</h3>
+<p>
+
+</p>
