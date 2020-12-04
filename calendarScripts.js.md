@@ -8,3 +8,7 @@ calendar. Our code then fills(color based) the date that has data. The code call
 <p> One thing we can expect is that data will grow, once data populates all dates on a calendar for example. How do I quickly access a date from 6 months, 12 months ago? Well, how do I access it quicker. What should be in place once a calendar becomes too populated and worthless to properly convey 'held' data?
 This is the issue that this script will face and will have to solve in a future update. For now a quick implementation is to add a recent box, that has the ten last dates that have data. For a sort of quick reference. 
 
+<h3>Edge Cases </h3>
+<p>Because this file has a function call our API: getQueryData, we are bound by its edge cases. So a string and actual MySQL query. 
+</p>
+
